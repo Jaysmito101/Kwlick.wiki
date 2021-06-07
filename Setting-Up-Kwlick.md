@@ -12,7 +12,7 @@
 
 * If you are not using an IDE you can just place it in your class path and use it for compilation.
 
-## Compiling and Runiung with the Jar
+## Compiling and Running with the Jar
 
 If you are using any IDE like IntelliJ or Eclipse just adding the jar to external dependencies will do it!
 
