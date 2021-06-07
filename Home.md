@@ -25,3 +25,7 @@ Also if you are not interested in learning about the entire games(they can be bi
 
 ## Acievements
 * I could simulate `50,000` particles with random motions at about 20 FPS with 60-65% CPU Usage and almost 1-2% GPU(Just for other OS tasks not the game engine) .( On my Intel-Pentium-G4400, I guess modern CPU will have much better performance )
+
+### For next check out :-
+
+* [Setting Up Kwlick](https://github.com/Jaysmito101/Kwlick/wiki/Setting-Up-Kwlick)
