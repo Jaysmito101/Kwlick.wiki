@@ -1,5 +1,3 @@
-# Setting Up Kwlick
-
 ## Using as a library
 
 * Go the main github page of [Kwlick](https://github.com/Jaysmito101/Kwlick)
