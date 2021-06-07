@@ -30,6 +30,24 @@ OR
     javac -cp .;Kwilick(with source).jar App.java
 
 And for Running :
-    java -cp .;Kwilick.jar App
+
+     java -cp .;Kwilick.jar App
+
 OR
-    java -cp .;Kwilick(with source).jar App
+
+     java -cp .;Kwilick(with source).jar App
+
+
+# Using From Source
+
+* Clone the repository:
+
+      git clone https://github.com/Jaysmito101/Kwlick.git
+
+* Delete everything other than the `src` folder.
+
+* Just place the `com` folder from the `src` folder in your project source.
+
+* The classes will get compiled as per your imports so no need to worry about anything else.
+
+Done!
