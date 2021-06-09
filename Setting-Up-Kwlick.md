@@ -38,7 +38,7 @@ OR
      java -cp .;Kwilick(with source).jar App
 
 
-# Using From Source
+## Using From Source
 
 * Clone the repository:
 
