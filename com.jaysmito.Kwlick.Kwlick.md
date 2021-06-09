@@ -43,7 +43,7 @@ This is the main API to use the Kwlick engine and control its state.
 
 
 | ⚠️ All Destroy Entity method do not destroy the entity immediately. They can be understood as asynchronous. They schedule the Entity for destruction. The destroy without any delay function schedules it to be destroyed as fast as possible but not immediately. |
-| -- |
+|:-- |
 
 So Keeping the above statement in mind the following piece of code will not work as expexted:
 
