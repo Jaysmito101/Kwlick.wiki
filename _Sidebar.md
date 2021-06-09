@@ -8,4 +8,4 @@
 
 ## Kwlick Docs
 
-* [Kwlick](https://github.com/Jaysmito101/Kwlick/wiki/Kwlick-docs)
+* [com.jaysmito.Kwlick.Kwlick](https://github.com/Jaysmito101/Kwlick/wiki/com.jaysmito.Kwlick.Kwlick)
