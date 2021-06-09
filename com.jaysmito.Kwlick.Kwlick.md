@@ -42,6 +42,40 @@ This is the main API to use the Kwlick engine and control its state.
  :small_orange_diamond: These methods should only be called when a proper scene is loaded and is `Kwlick.LaunchApp()` has been called else the the behavior may will be undefined.
 
 
+| ⚠️ All Destroy Entity method do not destroy the entity immediately. They can be understood as asynchronous. They schedule the Entity for destruction. The destroy without any delay function schedules it to be destroyed as fast as possible but not immediately. |
+| -- |
+
+So Keeping the above statement in mind the following piece of code will not work as expexted:
+
+    Circle c = new Circle(100); // Creating circle of radius 100
+    c.name = "MyCircle";
+    Text t = new Text("Generate new circle!");
+    t1.addClickListener(new ClickListener(){
+	@Override
+	public void OnClick(ClickEvent e){
+            Kwlick.DestroyEntity(c); // this is line x
+            c = new Circle(Math.random()*500);
+            Kwlick.AddEntity(c); // this is line y
+        }
+    }
+
+This will not work as the circle will get destroyed after it is created(Line x schedules destruction but actual destruction may be after Line y).
+
+So the fix is change the name of the new Object :-
+
+    Circle c = new Circle(100); // Creating circle of radius 100
+    c.name = "MyCircle";
+    Text t = new Text("Generate new circle!");
+    t1.addClickListener(new ClickListener(){
+	@Override
+	public void OnClick(ClickEvent e){
+            Kwlick.DestroyEntity(c); // this is line x
+            c = new Circle(Math.random()*500);
+            c.name = "" + Math.random();// Here you can use your own name generating algorithm
+            Kwlick.AddEntity(c); // this is line y
+        }
+    }    
+
 ## For next see:-
 
 * [Entity](https://github.com/Jaysmito101/Kwlick/wiki/com.jaysmito.Kwlick.Entity)
