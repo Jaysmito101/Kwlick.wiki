@@ -5,8 +5,7 @@
 | ---------- | ---- | ----------- |
 | position | Vector2 | This is the position of the entity in *World Coordinates*. |
 | scale | float| This is the scale of the entity. |
-| rotation | float | This is the rotation of the entity. |⚠️ This is not very stable. |
-| -- | |
+| rotation | float | This is the rotation of the entity. <br> ⚠️ Warning: This is not very stable. |
 
 ## Constructors
 
