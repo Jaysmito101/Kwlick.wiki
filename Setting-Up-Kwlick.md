@@ -25,8 +25,11 @@ It is recommended to create come `Batch` or `Shell` scripts for compiling your p
 You can see that most examples and demos use something like this(most have `.bat` files)
 
 So, for compiling (Application with entry point `App.java`) :
+
     javac -cp .;Kwilick.jar App.java
+
 OR
+
     javac -cp .;Kwilick(with source).jar App.java
 
 And for Running :
