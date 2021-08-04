@@ -15,7 +15,7 @@ Also if you are not interested in learning about the entire games(they can be bi
 * Though CPU based but this is enough performance for any game you can make in it!
 * A very simple particle system( in a early stage )
 * Realistic Gravity Simulation
-* Force Resolvers with just 1 line
+* Force Resolvers
 * Collision systems
 * Primitive shapes
 * Camera control
@@ -26,7 +26,7 @@ Also if you are not interested in learning about the entire games(they can be bi
 ## Acievements
 * I could simulate `50,000` particles with random motions at about 20 FPS with 60-65% CPU Usage and almost 1-2% GPU(Just for other OS tasks not the game engine) .( On my Intel-Pentium-G4400, I guess modern CPU will have much better performance )
 
-* I made a clone of The popular game `Flappy Birds` Completely in Kwlick! Its available in the example apps ([here](https://github.com/Jaysmito101/Kwlick/tree/master/example-apps/flappybird)).
+* I made a clone of The popular game `Flappy Bird` Completely in Kwlick! Its available in the example apps ([here](https://github.com/Jaysmito101/Kwlick/tree/master/example-apps/flappybird)).
 
 ### For next check out :-
 
